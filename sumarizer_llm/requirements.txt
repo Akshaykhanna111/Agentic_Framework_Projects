@@ -1,0 +1,11 @@
+openai
+gradio
+requests
+beautifulsoup4
+python-dotenv
+streamlit
+google-genai
+groq
+python-docx 
+PyPDF2 
+streamlit

@@ -1,0 +1,13 @@
+openai>=1.0.0
+gradio
+streamlit
+requests
+beautifulsoup4
+python-dotenv
+python-docx
+PyPDF2
+google-genai
+groq
+ipykernel
+openai-agents
+sendgrid
